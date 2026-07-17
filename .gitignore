@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Private Discord exports and generated analysis
+discord_chats*
+discord_analysis_results*/
+
+.DS_Store
+Thumbs.db
+
